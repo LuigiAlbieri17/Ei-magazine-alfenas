@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* height: 100vh; */
+    box-sizing: border-box;
+    background-color: #00C3D0;
+    color: #000000;
+}
+.cabecalho {
+      padding: 2% 0% 0% 10%;
+}
+.cabecalho__menu{
+    display: flex;
+    gap: 2%;
+    align-items: baseline;
+}
+.cabecalho__menu__link{
+     text-decoration: none;
+     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serifs;
+     font-size: 24px;
+     color: #FFED00;
+}
+.cabecalho__menu__moov{
+    text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serifs;
+     padding: 2px 2px;
+    font-size: 24px;
+     background-color: darkblue;
+     color: darkorange;
+     border: 2px solid darkorange;
+     border-radius: 8px;
+}
+.cabecalho__menu__moov:hover{
+        text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serifs;
+     padding: 2px 2px;
+    font-size: 24px;
+     background-color: darkorange;
+     color: darkblue;
+     border: 2px solid darkblue;
+     border-radius: 8px;
+}
+.titulo-destaque{
+    color: #FFED00;
+}
+
+.apresentacao{
+    padding: 8% 13%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.apresentacao__conteudo{
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+}
+
+.apresentacao__conteudo__titulo{
+    font-size: 36px;
+    font-family: 'Krona One', sans-serif;
+}
+
+.apresentacao__conteudo__texto{
+    font-size: 24px;
+    font-family: 'Montserrat', sans-serif;
+    padding: 15px 0;
+}
+.apresentacao__endereco{
+    font-size: 24px;
+    font-family: 'Montserrat', sans-serif;
+    color: #FFED00;
+}
+ .apresentacao__links{
+    display: flex;
+    justify-content: space-between;
+     flex-direction: column;
+     align-items: center;
+     margin: 35px;
+     gap: 32px;
+}
+.apresentacao__redes{
+    color: white;
+    font-family: 'Krona One' , "sants-serif";
+    font-weight: 400;
+    font-size: 24px;
+    
+}
+
+.ancora__btn{
+    /* background-color: #FFED00; */
+     display: flex;
+    gap: 16px;
+    justify-content: center;
+    border: 2px solid #FFED00;
+    width: 280px;
+    padding: 24px 0;
+    text-align: center;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    color:#FFED00;
+    font-family: 'Montserrat', sans-serif;
+   margin: 2%;
+    cursor: pointer;
+    align-items: center;
+   
+}
+.ancora__moov{
+       display: flex;
+    justify-content: center;
+    gap: 16px;
+    color: darkorange;
+    background-color: darkblue;
+    border: 3px solid darkorange;
+    border-radius: 16px;
+     width: 20px;
+    padding: 21.5px 0;
+     font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    text-align: center;
+  
+    
+}
+.ancora__btn:hover {
+    background-color: white;
+    color: #00C3D0;
+}
+    .ancora__moov:hover{
+        background-color: darkorange;
+        border: 3px solid darkblue;
+        color: darkblue;
+    }
+
+
+.rodape {
+    padding: 24px;
+    color: #000000;
+    background-color:#FFED00;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    
+}
+
+.texto__rodape {
+    display: flex;
+    justify-content: center ;
+   padding: 24px 0;
+   font-size: 24px;
+   gap: 5px;
+}
+.link__rodape{
+   text-decoration: none;
+    color: #00C3D0;
+}

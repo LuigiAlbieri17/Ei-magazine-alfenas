@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre a EI! Magazine</title>
+    <link rel="stylesheet" href="/Styles/style.css">
+    <style>
+        /* só um pouquinho de CSS extra – joga no final do style.css ou aqui mesmo */
+        .sobre { padding: 10% 8%; text-align: center; }
+        .sobre h1 { font-size: 40px; margin-bottom: 40px; }
+        .sobre strong { color: #FFED00; }
+
+        .valores {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 50px 0;
+        }
+        .valor {
+            width: 300px;
+            padding: 30px 20px;
+            background: rgba(255,255,255,0.1);
+            border: 3px solid #FFED00;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        .valor:hover { background: #FFED00; color: #000 !important; transform: translateY(-10px); }
+        .valor h3 { font-family: 'Krona One'; font-size: 28px; margin-bottom: 15px; color: #ffffff;cursor: default; }
+        .valor p { font-size: 20px; line-height: 1.5; }
+
+        /* accordion simples de "nossa história" – abre e fecha clicando */
+        .historia {
+            max-width: 800px;
+            margin: 60px auto;
+            background: white;
+            color: #000;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .historia-titulo {
+            background: #FFED00;
+            color: #000;
+            padding: 25px;
+            font-family: 'Krona One';
+            font-size: 26px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .historia-conteudo {
+            padding: 0 30px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.6s ease, padding 0.6s ease;
+        }
+        .historia-conteudo.aberto {
+            padding: 30px;
+            max-height: 400px;
+        }
+
+        .endereco-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #FFED00;
+            color: #000;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+        .endereco-btn:hover { background: white; }
+
+        @media (max-width: 768px) {
+            .sobre h1 { font-size: 32px; }
+            .valor { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__link" href="./index.html">Home</a>
+            <a class="cabecalho__menu__link" style="background:#FFED00;color:#000;padding:5px 15px;border-radius:8px;">Sobre a loja</a>
+            <a class="cabecalho__menu__moov" href="./moov.html">MOOV</a>
+        </nav>
+    </header>
+
+    <main class="sobre">
+        <h1>Quem somos a <strong>EI! Magazine</strong>?</h1>
+
+        <div class="valores">
+            <div class="valor">
+                <h3>👗 Moda pra todos</h3>
+                <p>Do bebê ao vovô – roupa infantil, feminina, masculina e plus size com preço que cabe no bolso.</p>
+            </div>
+            <div class="valor">
+                <h3>💛 Desde 6 outubro de 2004 em Alfenas</h3>
+                <p>No coração da Praça Getúlio Vargas, 215. Todo mundo já passou na frente!</p>
+            </div>
+            <div class="valor">
+                <h3>✨ Qualidade + atendimento</h3>
+                <p>A gente escolhe peça por peça pra você sair feliz e voltar sempre.</p>
+            </div>
+        </div>
+
+        <!-- accordion interativo (só CSS) -->
+        <div class="historia">
+            <div class="historia-titulo" onclick="this.nextElementSibling.classList.toggle('aberto')">
+                Nossa história (clica aqui pra abrir)
+            </div>
+            <div class="historia-conteudo">
+                <p>Porque quem entra aqui uma vez, volta sempre.<br><br>
+                    Não é sorte: é o Grupo Max Shop trazendo as principais tendências, preço imbatível e equipe que entende de moda de verdade.  
+                    São mais de 21 anos enchendo o guarda-roupa das famílias de Alfenas com roupa boa, bonita e que dura.  
+                    Pergunta pra qualquer alfenense se ja comprou na loja: 9 entre 10 vão falar “ lógico!”.  
+                    Vem fazer parte desse time você também.</p>
+            </div>
+        </div>
+
+        <a href="https://maps.app.goo.gl/UWDVfjgwU816dcS37" target="_blank" class="endereco-btn">
+            📍 Praça Getúlio Vargas, 215 – Centro
+        </a>
+
+        <br><br>
+
+        <a href="https://wa.me/5535998599251" class="ancora__btn" style="display:inline-flex;width:auto;padding:20px 40px;">
+            <img src="./Assets/zapzap.png" style="height:30px;"> Falar no WhatsApp
+        </a>
+    </main>
+
+    <footer class="rodape">
+        <p class="texto__rodape">Desenvolvido por <a class="link__rodape" href="https://www.instagram.com/l.albieri.l"> @Luigi Albieri</a></p>
+    </footer>
+</body>
+</html>
